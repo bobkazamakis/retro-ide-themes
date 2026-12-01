@@ -2,8 +2,7 @@
 """Generate twenty-one full Zed UI and syntax themes.
 
 The palettes come from build_schemes.py. Each generated file is a standalone
-Zed theme family with one theme, suitable for ~/.config/zed/themes. The UI
-surface hierarchy adapts iccir's macOS-inspired Timeless Theme for Zed.
+Zed theme family with one theme, suitable for ~/.config/zed/themes.
 """
 
 from __future__ import annotations
@@ -31,6 +30,70 @@ DARK_SCHEMES = {
 TURBO_SCHEMES = {
     "Turbo Pascal",
     "Turbo C++ 3.0",
+}
+
+# macOS Classic's UI colors, from upstream commit 22266e11c4b8.
+# https://github.com/huacnlee/zed-theme-macos-classic/blob/22266e11c4b8962be2e259011251b4016ff00552/themes/macos-classic.json
+MACOS_CLASSIC_UI = {
+    "light": {
+        "border": "#D2D2D2",
+        "border.variant": "#E0E0E0",
+        "border.focused": "#EEEEEE",
+        "border.selected": "#DADADA",
+        "border.transparent": "#DADADA",
+        "border.disabled": "#DCDBDA",
+        "elevated_surface.background": "#F7F7F7",
+        "surface.background": "#F9F9F9",
+        "background": "#FFFFFF",
+        "element.background": "#E0E0E0",
+        "element.hover": "#D0D0D0",
+        "element.selected": "#C7DEFF",
+        "ghost_element.hover": "#D7D5D577",
+        "ghost_element.selected": "#E4E0E0",
+        "text": "#000000",
+        "text.muted": "#505050",
+        "text.placeholder": "#929292",
+        "text.accent": "#1F6AE2",
+        "status_bar.background": "#E9E9E9",
+        "title_bar.background": "#FEFEFE",
+        "toolbar.background": "#FFFFFF",
+        "tab_bar.background": "#E9E9E9",
+        "tab.inactive_background": "#E9E9E9",
+        "tab.active_background": "#FFFFFF",
+        "panel.background": "#F9F9F9",
+        "scrollbar.thumb.background": "#C8C8C8AA",
+        "scrollbar.thumb.hover_background": "#C8C8C8AA",
+        "scrollbar.track.background": "#FFFFFF",
+    },
+    "dark": {
+        "border": "#404040",
+        "border.variant": "#3A3A3A",
+        "border.focused": "#3A3A3AFF",
+        "border.selected": "#3A3A3A",
+        "border.transparent": "#3A3A3A",
+        "border.disabled": "#3A3A3A",
+        "elevated_surface.background": "#1E1D1E",
+        "surface.background": "#1E1D1E",
+        "background": "#131313",
+        "element.background": "#373636",
+        "element.hover": "#353436",
+        "element.active": "#353436",
+        "element.selected": "#353436",
+        "ghost_element.hover": "#353436",
+        "ghost_element.selected": "#474646",
+        "text": "#CACCCA",
+        "text.muted": "#9E9E9E",
+        "status_bar.background": "#272727",
+        "title_bar.background": "#323232",
+        "toolbar.background": "#131313",
+        "tab_bar.background": "#232323",
+        "tab.inactive_background": "#232323",
+        "tab.active_background": "#131313",
+        "panel.background": "#1E1D1E",
+        "scrollbar.thumb.background": "#4C4D4DAA",
+        "scrollbar.thumb.hover_background": "#4C4D4D",
+        "scrollbar.track.background": "#131313",
+    },
 }
 
 HEX_COLOR = re.compile(r"#[0-9A-Fa-f]{6}(?:[0-9A-Fa-f]{2})?$")
@@ -290,6 +353,7 @@ def timeless_ui_palette(scheme):
 def build_theme(scheme):
     colors = scheme["colors"]
     dark = scheme["name"] in DARK_SCHEMES
+    appearance = "dark" if dark else "light"
     background = colors["g_bg"]
     ui = timeless_ui_palette(scheme)
     transparent = alpha(ui["background"], "00")
@@ -453,9 +517,13 @@ def build_theme(scheme):
         for spec in SYNTAX_SPECS
     }
 
+    if scheme["name"] not in TURBO_SCHEMES:
+        style.update({key: zed_color(value)
+                      for key, value in MACOS_CLASSIC_UI[appearance].items()})
+
     return {
         "name": theme_name(scheme),
-        "appearance": "dark" if dark else "light",
+        "appearance": appearance,
         "style": style,
     }
 

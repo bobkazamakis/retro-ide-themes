@@ -65,6 +65,10 @@ To install only an editor scheme, import an `.icls` file from
 
 ### Zed
 
+The Zed themes use [macOS Classic](https://github.com/huacnlee/zed-theme-macos-classic)
+UI colors and keep their original editor palettes. Turbo Pascal and Turbo C++ 3.0
+keep their Borland-style UI. See the [macOS Classic license](zed/LICENSE-macos-classic).
+
 ```sh
 mkdir -p ~/.config/zed/themes
 cp zed/themes/*.json ~/.config/zed/themes/
