@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate twenty-one JetBrains editor schemes and Islands UI themes.
+"""Generate JetBrains editor schemes and Islands UI themes.
 
 The palettes come from build_schemes.py. The output is a cross-product
 IntelliJ Platform plugin for JetBrains IDEs 2025.3 and newer, plus standalone
@@ -29,7 +29,7 @@ IMPORTABLE_SCHEMES = OUT / "schemes"
 
 PLUGIN_ID = "retro.ide.islands.themes"
 PLUGIN_NAME = "Retro IDE Islands Themes"
-PLUGIN_VERSION = "1.3.1"
+PLUGIN_VERSION = "1.3.2"
 PLUGIN_VENDOR = "Retro IDE Themes"
 SINCE_BUILD = "253"
 FONT_NAME = "JetBrains Mono"
@@ -37,6 +37,7 @@ FONT_SIZE = 14
 LINE_SPACING = 1.1
 
 DARK_SCHEMES = {
+    "Borland Delphi VB6++ Dark",
     "Turbo Pascal",
     "Turbo C++ 3.0",
     "Visual Studio 2012 Dark",
@@ -890,7 +891,7 @@ def build_plugin_xml():
     depends.text = "com.intellij.modules.platform"
     description = ET.SubElement(root, "description")
     description.text = (
-        "Twenty-one retro IDE color schemes with matching Islands UI themes "
+        "Twenty-two retro IDE color schemes with matching Islands UI themes "
         "for IntelliJ Platform-based JetBrains IDEs.")
     extensions = ET.SubElement(root, "extensions", {"defaultExtensionNs": "com.intellij"})
     for scheme in SCHEMES:

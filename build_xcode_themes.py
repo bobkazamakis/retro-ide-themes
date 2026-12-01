@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the same twenty-one retro schemes as Xcode themes (.xccolortheme).
+"""Write the shared retro schemes as Xcode themes (.xccolortheme).
 
 The palettes come from build_schemes.py. That file stays the one source of the
 colors, therefore a Sublime Text scheme and its Xcode theme cannot disagree.
@@ -180,6 +180,7 @@ FLAT_VARIABLES = {
     "Turbo C++ 3.0",
     "Visual Studio 2012 Light",
     "Borland Delphi VB6++",
+    "Borland Delphi VB6++ Dark",
 }
 
 

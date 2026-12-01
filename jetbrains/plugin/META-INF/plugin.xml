@@ -1,11 +1,11 @@
 <idea-plugin>
   <id>retro.ide.islands.themes</id>
   <name>Retro IDE Islands Themes</name>
-  <version>1.3.1</version>
+  <version>1.3.2</version>
   <vendor>Retro IDE Themes</vendor>
   <idea-version since-build="253" />
   <depends>com.intellij.modules.platform</depends>
-  <description>Twenty-one retro IDE color schemes with matching Islands UI themes for IntelliJ Platform-based JetBrains IDEs.</description>
+  <description>Twenty-two retro IDE color schemes with matching Islands UI themes for IntelliJ Platform-based JetBrains IDEs.</description>
   <extensions defaultExtensionNs="com.intellij">
     <themeProvider id="aabbe5f5-840d-530d-8497-e0f30f4bee59" path="/themes/visual-studio-2012-light.theme.json" targetUi="islands" />
     <bundledColorScheme id="R.C. - Visual Studio 2012 Light" path="colorSchemes/visual-studio-2012-light" />
@@ -29,6 +29,8 @@
     <bundledColorScheme id="R.C. - Visual C++ 6" path="colorSchemes/visual-c-6" />
     <themeProvider id="3125046f-b6ea-540a-a51d-e4c4cbb5fdf6" path="/themes/borland-delphi-vb6.theme.json" targetUi="islands" />
     <bundledColorScheme id="R.C. - Borland Delphi VB6++" path="colorSchemes/borland-delphi-vb6" />
+    <themeProvider id="b0fd6893-82b8-5a0d-b849-8004bb3e9f61" path="/themes/borland-delphi-vb6-dark.theme.json" targetUi="islands" />
+    <bundledColorScheme id="R.C. - Borland Delphi VB6++ Dark" path="colorSchemes/borland-delphi-vb6-dark" />
     <themeProvider id="d7dbb849-8cb9-52e9-bdce-30ddb04e4569" path="/themes/borland-c-builder.theme.json" targetUi="islands" />
     <bundledColorScheme id="R.C. - Borland C++ Builder" path="colorSchemes/borland-c-builder" />
     <themeProvider id="92ba887d-b200-583b-b3ef-6656999e4a0a" path="/themes/eclipse-classic.theme.json" targetUi="islands" />

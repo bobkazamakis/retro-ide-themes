@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate twenty-one retro IDE Sublime Text color schemes from one canonical rule set.
+"""Generate retro IDE Sublime Text color schemes from one canonical rule set.
 
 Every scheme gets the SAME rule list (same names, same scopes, same order).
 Only the colors and the font styles change, through per-scheme role palettes.
@@ -1679,6 +1679,72 @@ BORLAND_DELPHI_VB6_PLUS_PLUS = palette_variant(
 )
 
 
+# Keep the light scheme's color families and faces on a blue-charcoal editor.
+BORLAND_DELPHI_VB6_PLUS_PLUS_DARK = palette_variant(
+    BORLAND_DELPHI_VB6_PLUS_PLUS,
+    "Borland Delphi VB6++ Dark",
+    "Borland Delphi VB6++ Dark — slate editor, blue keywords, teal types, "
+    "italic green comments, brick-red strings, and purple literals",
+    {
+        "g_bg": "#1B202B", "g_fg": "#E4E1D9", "g_caret": "#E4E1D9",
+        "g_block_caret": "#B1C9EF", "g_invisibles": "#596377",
+        "g_line_hl": "#252B38", "g_sel": "#2C3E60", "g_sel_border": "#6686C2",
+        "g_inactive_sel": "#2D3441", "g_inactive_sel_fg": "#E4E1D9",
+        "g_highlight": "#435477", "g_find": "#343F58", "g_find_fg": "#E4E1D9",
+        "g_gutter_fg": "#A4ADBC", "g_gutter_fg_hl": "#B1C9EF",
+        "g_guide": "#414A5B", "g_active_guide": "#7792BE",
+        "g_stack_guide": "#343D4D", "g_fold": "#919AAA", "g_shadow": "#00000055",
+        "g_accent": "#86A9F6", "g_brackets": "#B1C9EF", "g_tags": "#B1C9EF",
+
+        "comment": "#83B98B", "doc": "#83B98B", "doc_key": "#8CCFC3",
+        "codetag": "#8CCFC3",
+        "string": "#E99B8E", "string_raw": "#E99B8E", "char": "#E99B8E",
+        "escape": "#D6A4E8", "interp_punct": "#D6A4E8",
+        "interp_fg": "#E4E1D9", "interp_bg": "#302630",
+        "regexp": "#E99B8E", "regexp_op": "#D6A4E8",
+        "number": "#D6A4E8", "const_lang": "#D6A4E8",
+        "const_other": "#D6A4E8", "enum_member": "#D6A4E8",
+
+        "keyword": "#90AFFF", "keyword_control": "#90AFFF",
+        "module": "#69C7BB", "storage_type": "#90AFFF",
+        "storage_mod": "#90AFFF", "self": "#90AFFF",
+        "operator_word": "#90AFFF", "operator": "#E4E1D9",
+        "operator_decl": "#B1C9EF", "preproc": "#90AFFF", "macro": "#D6A4E8",
+        "preproc_inactive": "#A4ADC0", "directive_value": "#B1C9EF",
+        "attribute": "#D6A4E8", "attr_option": "#D6A4E8",
+        "type": "#69C7BB", "type_lib": "#8CCFC3", "type_alias": "#69C7BB",
+        "generic": "#D6A4E8", "type_punct": "#69C7BB", "type_fallback": "#69C7BB",
+
+        "func_decl": "#B1C9EF", "func_call": "#B1C9EF", "func_builtin": "#B1C9EF",
+        "func_global_decl": "#B1C9EF", "func_global_call": "#B1C9EF",
+        "func_member_decl": "#B1C9EF", "func_member_call": "#B1C9EF",
+        "arg_label": "#AAB0BF", "param": "#AAB0BF", "init": "#B1C9EF",
+        "accessor": "#90AFFF", "shorthand": "#D6A4E8",
+        "var": "#E4E1D9", "var_decl": "#E4E1D9", "var_local": "#E4E1D9",
+        "var_global": "#E99B8E", "member": "#8CCFC3",
+        "member_static": "#D6A4E8", "var_project": "#E4E1D9",
+        "punct": "#E4E1D9", "brace": "#E4E1D9",
+        "continuation": "#A4ADC0", "label": "#B1C9EF",
+
+        "invalid_fg": "#F4E6E7", "invalid_bg": "#612E3A", "deprecated_bg": "#644572",
+        "head": "#B1C9EF", "bold": "#E4E1D9", "italic": "#E4E1D9",
+        "link": "#90AFFF", "raw": "#E99B8E", "raw_bg": "#302630",
+        "list_punct": "#B1C9EF", "quote": "#83B98B", "key": "#8CCFC3",
+        "tag": "#69C7BB", "tag_attr": "#E99B8E",
+        "diff_add_fg": "#83B98B", "diff_add_bg": "#23372E",
+        "diff_del_fg": "#E99B8E", "diff_del_bg": "#3D2931",
+        "diff_chg_fg": "#B1C9EF", "diff_chg_bg": "#26354D",
+        "reg_red": "#F58E94", "reg_orange": "#E99B8E", "reg_yellow": "#D6A4E8",
+        "reg_green": "#83B98B", "reg_blue": "#90AFFF", "reg_purple": "#D6A4E8",
+        "reg_pink": "#E99B8E",
+    },
+)
+BORLAND_DELPHI_VB6_PLUS_PLUS_DARK["popup"] = (
+    "html { background-color: #1B202B; color: #E4E1D9; "
+    "border: 1px solid #6686C2; } a { color: #90AFFF; }"
+)
+
+
 # Modern companions: today's defaults of three IDEs whose classic look is in
 # this pack. Values come from the shipped themes where one exists (Xcode 27.2
 # Default (Light), the IntelliJ 2026.3 "Light" scheme) and from Microsoft's
@@ -1738,7 +1804,8 @@ INTELLIJ_LIGHT = palette_variant(
 
 SCHEMES = [VS2012_LIGHT, VS_ENHANCED_LIGHT, VS_ENHANCED_GLOBALS_MEMBERS_LIGHT,
            DELPHI, TP, TCPP, XCODE, XCODE_DEFAULT_LIGHT, VB6, VC6,
-           BORLAND_DELPHI_VB6_PLUS_PLUS, BCB, ECLIPSE, VS2012_DARK, VS_ENHANCED_DARK,
+           BORLAND_DELPHI_VB6_PLUS_PLUS, BORLAND_DELPHI_VB6_PLUS_PLUS_DARK,
+           BCB, ECLIPSE, VS2012_DARK, VS_ENHANCED_DARK,
            IDEA, INTELLIJ_LIGHT, EMACS, VIM, CW, NPP]
 
 # The side view with the line numbers uses the editor background. The line

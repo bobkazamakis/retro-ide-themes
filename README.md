@@ -1,6 +1,6 @@
 # Retro IDE themes
 
-Twenty-one classic, enhanced, and modern editor themes for Sublime Text, Xcode,
+Twenty-two classic, enhanced, and modern editor themes for Sublime Text, Xcode,
 JetBrains IDEs, and Zed.
 
 ## Themes
@@ -13,6 +13,7 @@ JetBrains IDEs, and Zed.
 - R.C. - Visual C++ 6
 - R.C. - Visual Basic 6
 - R.C. - Borland Delphi VB6++
+- R.C. - Borland Delphi VB6++ Dark
 - R.C. - Xcode Classic
 - R.C. - Xcode Default (Light)
 - R.C. - IntelliJ IDEA Default

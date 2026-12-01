@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate twenty-one full Zed UI and syntax themes.
+"""Generate full Zed UI and syntax themes.
 
 The palettes come from build_schemes.py. Each generated file is a standalone
 Zed theme family with one theme, suitable for ~/.config/zed/themes.
@@ -21,6 +21,7 @@ SCHEMA = "https://zed.dev/schema/themes/v0.2.0.json"
 AUTHOR = "Retro IDE Themes"
 
 DARK_SCHEMES = {
+    "Borland Delphi VB6++ Dark",
     "Turbo Pascal",
     "Turbo C++ 3.0",
     "Visual Studio 2012 Dark",
