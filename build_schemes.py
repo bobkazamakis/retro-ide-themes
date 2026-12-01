@@ -1679,14 +1679,14 @@ BORLAND_DELPHI_VB6_PLUS_PLUS = palette_variant(
 )
 
 
-# Keep the light scheme's color families and faces on a blue-charcoal editor.
+# Keep the light scheme's color families and faces on macOS Classic Dark's editor background.
 BORLAND_DELPHI_VB6_PLUS_PLUS_DARK = palette_variant(
     BORLAND_DELPHI_VB6_PLUS_PLUS,
     "Borland Delphi VB6++ Dark",
-    "Borland Delphi VB6++ Dark — slate editor, blue keywords, teal types, "
+    "Borland Delphi VB6++ Dark — charcoal editor, blue keywords, teal types, "
     "italic green comments, brick-red strings, and purple literals",
     {
-        "g_bg": "#1B202B", "g_fg": "#E4E1D9", "g_caret": "#E4E1D9",
+        "g_bg": "#131313", "g_fg": "#E4E1D9", "g_caret": "#E4E1D9",
         "g_block_caret": "#B1C9EF", "g_invisibles": "#596377",
         "g_line_hl": "#252B38", "g_sel": "#2C3E60", "g_sel_border": "#6686C2",
         "g_inactive_sel": "#2D3441", "g_inactive_sel_fg": "#E4E1D9",
@@ -1740,7 +1740,7 @@ BORLAND_DELPHI_VB6_PLUS_PLUS_DARK = palette_variant(
     },
 )
 BORLAND_DELPHI_VB6_PLUS_PLUS_DARK["popup"] = (
-    "html { background-color: #1B202B; color: #E4E1D9; "
+    "html { background-color: #131313; color: #E4E1D9; "
     "border: 1px solid #6686C2; } a { color: #90AFFF; }"
 )
 

@@ -16,9 +16,9 @@
   <colors>
     <option name="CARET_COLOR" value="E4E1D9" />
     <option name="CARET_ROW_COLOR" value="252B38" />
-    <option name="CONSOLE_BACKGROUND_KEY" value="1B202B" />
+    <option name="CONSOLE_BACKGROUND_KEY" value="131313" />
     <option name="DOCUMENTATION_COLOR" value="302630" />
-    <option name="GUTTER_BACKGROUND" value="1B202B" />
+    <option name="GUTTER_BACKGROUND" value="131313" />
     <option name="INDENT_GUIDE" value="414A5B" />
     <option name="LINE_NUMBERS_COLOR" value="A4ADBC" />
     <option name="LINE_NUMBER_ON_CARET_ROW_COLOR" value="B1C9EF" />
@@ -41,7 +41,7 @@
     <option name="FILESTATUS_DELETED" value="E99B8E" />
     <option name="FILESTATUS_UNKNOWN" value="F58E94" />
     <option name="FILESTATUS_MERGED" value="D6A4E8" />
-    <option name="ScrollBar.background" value="1B202B" />
+    <option name="ScrollBar.background" value="131313" />
     <option name="ScrollBar.thumbColor" value="E4E1D928" />
     <option name="ScrollBar.hoverThumbColor" value="E4E1D955" />
     <option name="ScrollBar.Transparent.thumbColor" value="E4E1D928" />
@@ -55,7 +55,7 @@
     <option name="TEXT">
       <value>
         <option name="FOREGROUND" value="E4E1D9" />
-        <option name="BACKGROUND" value="1B202B" />
+        <option name="BACKGROUND" value="131313" />
       </value>
     </option>
     <option name="DEFAULT_IDENTIFIER">

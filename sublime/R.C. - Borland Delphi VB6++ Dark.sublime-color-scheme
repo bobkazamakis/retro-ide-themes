@@ -1,12 +1,12 @@
 {
-    // Borland Delphi VB6++ Dark — slate editor, blue keywords, teal types, italic green comments, brick-red strings, and purple literals
+    // Borland Delphi VB6++ Dark — charcoal editor, blue keywords, teal types, italic green comments, brick-red strings, and purple literals
     // Generated from the shared rule set. All schemes in this folder
     // carry the same rule names and the same scopes.
     "name": "R.C. - Borland Delphi VB6++ Dark",
     "author": "Retro IDE Themes",
     "variables":
     {
-        "g_bg":              "#1B202B",
+        "g_bg":              "#131313",
         "g_fg":              "#E4E1D9",
         "g_caret":           "#E4E1D9",
         "g_block_caret":     "#B1C9EF",
@@ -117,7 +117,7 @@
         "var_local":         "#E4E1D9",
         "var_global":        "#E99B8E",
         "member_static":     "#D6A4E8",
-        "g_gutter":          "#1B202B"
+        "g_gutter":          "#131313"
     },
 
     "globals":
@@ -157,7 +157,7 @@
         "bracket_contents_foreground":   "var(g_brackets)",
         "tags_options":                  "stippled_underline",
         "tags_foreground":               "var(g_tags)",
-        "popup_css": "html { background-color: #1B202B; color: #E4E1D9; border: 1px solid #6686C2; } a { color: #90AFFF; }"
+        "popup_css": "html { background-color: #131313; color: #E4E1D9; border: 1px solid #6686C2; } a { color: #90AFFF; }"
     },
 
     "rules":
